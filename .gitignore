@@ -1,0 +1,30 @@
+# --- Python Basics ---
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --- Virtual Environments ---
+venv/
+.venv/
+env/
+
+# --- ADK DATA ---
+.adk/
+**/tools/.adk/
+knowledge/framework.txt
+
+# --- IDEs ---
+.vscode/
+.idea/
+*.swp
+*.DS_STORE
+
+# --- Logs ---
+*.log
+
+# --- Security ---
+# It's advisable to avoid adding .env to repo
+# .env
+
+# --sensitive content --
+sec_val*/ 
