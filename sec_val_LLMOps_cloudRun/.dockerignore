@@ -1,0 +1,66 @@
+# --- Python Basics ---
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*$py.class
+
+# --- Virtual Environments ---
+venv/
+.venv/
+env/
+
+# --- Local Secrets & config ---
+.env
+
+# --- local output & telemetry
+output/
+
+# -- local knowledge -- 
+knowledge/
+
+# --- ADK DATA ---
+.adk/
+**/tools/.adk/
+
+# -- architecture --
+architecture*.py
+simple_architecure.py
+/*.png
+*.png
+
+# -- documentation --
+*.md
+*.pdf
+*.sh
+read*.txt
+
+# -- dev, testing & decrupted scipts --
+requirements-dev.txt
+test_adk.py
+run_evals*.py
+
+# --- IDEs ---
+.vscode/
+.idea/
+*.swp
+*.DS_STORE
+
+# --- Logs ---
+*.log
+
+# -- wrapper scripts --
+run_docker*.sh
+run_docker*.ps1
+*.sh
+
+# --- backup files & folders ---
+**/bkp/
+**/*bkp*
+security_validator/prompts_bkp.yaml
+
+# -- Cloud run exclusions (nuking heavy UI & heavy asset) --
+assets/
+chat_ui.py
+Makefile
+run_headless.sh
+run_headless.YAML

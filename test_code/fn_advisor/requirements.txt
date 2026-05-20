@@ -1,0 +1,11 @@
+google-adk
+google-cloud-aiplatform
+python-dotenv
+uvicorn
+yfinance
+google-cloud-language
+fmpsdk
+gnews 
+alpha_vantage
+pandas
+google-auth

@@ -1,0 +1,55 @@
+# --- Python Basics ---
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*$py.class
+
+# --- Virtual Environments ---
+venv/
+.venv/
+env/
+
+# --- Local Secrets & config ---
+.env
+
+# --- local output & telemetry
+output/
+
+# -- local knowledge -- 
+knowledge/
+
+# --- ADK DATA ---
+.adk/
+**/tools/.adk/
+
+# -- architecture --
+architecture*.py
+simple_architecure.py
+/*.png
+
+# -- documentation --
+*.md
+*.pdf
+readme*.txt
+
+# -- dev, testing & decrupted scipts --
+requirements-dev.txt
+test_adk.py
+run_evals*.py
+
+# --- IDEs ---
+.vscode/
+.idea/
+*.swp
+*.DS_STORE
+
+# --- Logs ---
+*.log
+
+# -- wrapper scripts --
+run_docker*.sh
+run_docker*.ps1
+
+# --- Security ---
+# It's advisable to avoid adding .env to repo
+ .env
