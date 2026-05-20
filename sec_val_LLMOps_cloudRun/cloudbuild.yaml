@@ -1,6 +1,0 @@
-steps:
-  - name: 'gcr.io/kaniko-project/executor:latest'
-    args:
-      - '--destination=us-central1-docker.pkg.dev/proj-r1/adk-repo/security-validator-adk:latest'
-      - '--cache=true'
-      - '--cache-ttl=6h'
